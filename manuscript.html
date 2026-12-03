@@ -9,7 +9,7 @@
   <meta name="author" content="Milton Pividori" />
   <meta name="author" content="Casey S. Greene" />
   <meta name="author" content="Marc Subirana-Granés" />
-  <meta name="dcterms.date" content="2026-10-27" />
+  <meta name="dcterms.date" content="2026-12-03" />
   <meta name="keywords" content="Down syndrome, trisomy 21, chromosome 21, eQTL, gene expression, whole blood" />
   <title>Common cis-eQTLs do not explain chromosome 21 gene expression deviations from the ploidy expectation in Trisomy 21</title>
   <style>
@@ -54,11 +54,11 @@
   <meta name="citation_title" content="Common *cis*-eQTLs do not explain chromosome 21 gene expression deviations from the ploidy expectation in Trisomy 21" />
   <meta property="og:title" content="Common *cis*-eQTLs do not explain chromosome 21 gene expression deviations from the ploidy expectation in Trisomy 21" />
   <meta property="twitter:title" content="Common *cis*-eQTLs do not explain chromosome 21 gene expression deviations from the ploidy expectation in Trisomy 21" />
-  <meta name="dc.date" content="2026-10-27" />
-  <meta name="citation_publication_date" content="2026-10-27" />
-  <meta property="article:published_time" content="2026-10-27" />
-  <meta name="dc.modified" content="2026-10-27T14:41:35+00:00" />
-  <meta property="article:modified_time" content="2026-10-27T14:41:35+00:00" />
+  <meta name="dc.date" content="2026-12-03" />
+  <meta name="citation_publication_date" content="2026-12-03" />
+  <meta property="article:published_time" content="2026-12-03" />
+  <meta name="dc.modified" content="2026-12-03T19:30:13+00:00" />
+  <meta property="article:modified_time" content="2026-12-03T19:30:13+00:00" />
   <meta name="dc.language" content="en-US" />
   <meta name="citation_language" content="en-US" />
   <meta name="dc.relation.ispartof" content="Manubot" />
@@ -86,9 +86,9 @@
   <meta name="citation_fulltext_html_url" content="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/" />
   <meta name="citation_pdf_url" content="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/manuscript.pdf" />
   <link rel="alternate" type="application/pdf" href="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/manuscript.pdf" />
-  <link rel="alternate" type="text/html" href="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/73f1c1cadc326449f65691d03ebae8e95fe60514/" />
-  <meta name="manubot_html_url_versioned" content="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/73f1c1cadc326449f65691d03ebae8e95fe60514/" />
-  <meta name="manubot_pdf_url_versioned" content="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/73f1c1cadc326449f65691d03ebae8e95fe60514/manuscript.pdf" />
+  <link rel="alternate" type="text/html" href="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/15c88b00e5669586b7d7ae438ee3e000a10af5e1/" />
+  <meta name="manubot_html_url_versioned" content="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/15c88b00e5669586b7d7ae438ee3e000a10af5e1/" />
+  <meta name="manubot_pdf_url_versioned" content="https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/15c88b00e5669586b7d7ae438ee3e000a10af5e1/manuscript.pdf" />
   <meta property="og:type" content="article" />
   <meta property="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="192x192" href="https://manubot.org/favicon-192x192.png" />
@@ -192,7 +192,7 @@ We compare the sample genotypes against common eQTLs found in whole blood of dis
 Overall, common <em>cis</em>-eQTLs affect HSA21 gene expression in people with T21 as they do in D21 individuals, but they do not explain which genes deviate from the expected 1.5-fold change.
 The genotype of one person can account for that person’s deviations, as in Hunter et al., but common <em>cis</em>-regulatory variation does not explain the deviation at the population level.</p>
 <h2 id="methods">Methods</h2>
-<h3 id="study-consent">Study consent</h3>
+<h3 id="study-participants-and-ethics">Study participants and ethics</h3>
 <p>As part of the INCLUDE project, the Linda Crnic Institute for Down Syndrome at the University of Colorado Anschutz Medical Campus enrolled participants under a study protocol approved by the Colorado Multiple Institutional Review Board (COMIRB #15-2170).
 Human Trisome Project (HTP) researchers at the Linda Crnic Institute for Down Syndrome obtained written informed consent from all participants over 7 years old, as allowed by their cognitive ability, or from their legally authorized representative.
 Regardless of study participant age or cognitive ability, researchers explained study procedures to the participant.
@@ -207,29 +207,19 @@ Whole-blood samples underwent red blood cell lysis and white blood cell fixation
 Pooled samples were stained with antibodies, with surface marker staining performed before permeabilization and intracellular transcription factor/phospho-epitope staining performed after.
 Cells were then labeled with Cell-ID Intercalator-Ir and quantified on a Helios mass cytometer.
 Batched FCS files were demultiplexed and individual samples were normalized across batches.</p>
-<h3 id="whole-genome-sequencing">Whole genome sequencing</h3>
+<h3 id="whole-genome-sequencing-and-alignment">Whole-genome sequencing and alignment</h3>
 <p>Whole genome sequencing of Human Trisome Project participants was performed at the Broad Institute as part of the NIH INCLUDE and Gabriella Miller Kids First projects, and the cohort is described by Feldman et al. <span class="citation" data-cites="11aafyDIp">[<a href="#ref-11aafyDIp" role="doc-biblioref">10</a>]</span>.
 PCR-free libraries were prepared from genomic DNA sheared to approximately 385 bp using the KAPA Hyper Prep kit without amplification, and sequenced on an Illumina NovaSeq 6000 (S4 flow cells) to a target read depth of ~30x coverage to produce 151 bp paired-end reads.</p>
 <p>Reads were aligned to the GRCh38 reference genome (Homo_sapiens_assembly38) with BWA-MEM v0.7.15, duplicate-marked with Picard v2.20.4, and base quality score recalibrated with GATK v4.0.10.1 using the Broad WholeGenomeGermlineSingleSample workflow.
-These analysis-ready CRAM files were used as the input for variant calling, without further preprocessing.</p>
-<h3 id="ploidy-aware-variant-calling-on-hsa21">Ploidy-aware variant calling on HSA21</h3>
-<p>Standard germline genotyping workflows assume a diploid genome and therefore misassign allele dosage on HSA21 in individuals with T21; for this reason, chromosome 21 was excluded from the association analyses of Feldman et al. <span class="citation" data-cites="11aafyDIp">[<a href="#ref-11aafyDIp" role="doc-biblioref">10</a>]</span>.
-We therefore re-called HSA21 variants directly from the aligned CRAM files with a ploidy-aware caller.
-Variants on HSA21 were called in 433 Human Trisome Project participants with whole genome sequencing data, comprising 419 participants with T21 and 14 D21 participants.
-Variants were called against the same GRCh38 reference with Octopus v0.7.4 <span class="citation" data-cites="14JixP88o">[<a href="#ref-14JixP88o" role="doc-biblioref">11</a>]</span>, using the individual caller on each sample independently and restricting calling to HSA21 (–regions chr21).
-The ploidy of HSA21 was set to 3 for participants with T21 (–contig-ploidies chr21=3), whereas D21 samples were called at the default ploidy of 2.
-All other Octopus parameters were left at their default values.</p>
-<p>Calls were filtered with the default Octopus hard-filter expression (QUAL &lt; 10, MQ &lt; 10, MP &lt; 10, AD &lt; 1, AF &lt; 0.01, AFB &gt; 0.25, SB &gt; 0.98, BQ &lt; 15, DP &lt; 1, ADP &lt; 1), and only records with FILTER = PASS were retained using BCFtools v1.21 <span class="citation" data-cites="eyOvxHVn">[<a href="#ref-eyOvxHVn" role="doc-biblioref">12</a>]</span>.
-Filtering retained approximately 85% of raw calls, corresponding to a median of 81,667 variants per T21 sample (range, 59,473 to 104,854) and 66,238 variants per D21 sample (range, 63,054 to 80,735).</p>
-<p>Within each group, PASS-filtered per-sample calls were merged with bcftools merge, keeping distinct alternate alleles at the same position as separate records (–merge none).
-Samples with no call at a merged site were assigned the homozygous reference genotype (–missing-to-ref; 0/0/0 in T21, 0/0 in D21).
-The samples were not jointly genotyped, so a missing call could not be distinguished from a homozygous reference genotype.
-The missingness may have lowered alternate allele frequencies at sites with incomplete calls.
-We therefore checked the T21 allele frequencies against those of GTEx whole-blood donors for a systematic offset (see <em>cis</em>-eQTL comparisons).
-The resulting call sets comprised 688,787 variant records in the T21 group and 189,474 in the D21 group.
-Of these, 529,386 T21 and 142,792 D21 records contained a single nucleotide variant (SNV), and 160,468 T21 and 46,845 D21 records contained an indel; a multiallelic record can contain both, so the two counts overlap.
-The workflow was implemented in Snakemake v9.16.3 <span class="citation" data-cites="1Anhy7wy0">[<a href="#ref-1Anhy7wy0" role="doc-biblioref">13</a>]</span> and run on the Alpine high-performance computing cluster (University of Colorado Boulder Research Computing).</p>
-<h3 id="cohort-filtering">Cohort filtering</h3>
+The resulting CRAM files were used for variant calling without further preprocessing.</p>
+<h3 id="ploidy-aware-variant-calling-and-joint-genotyping">Ploidy-aware variant calling and joint genotyping</h3>
+<p>CRAM files generated at the Broad Institute for the Human Trisome Project (dbGaP phs002981.v2.p1) were used to call HSA21 variants against GRCh38 with GATK v4.7.0.0 <span class="citation" data-cites="14nSa8zB9 15Mgg4tfC">[<a href="#ref-14nSa8zB9" role="doc-biblioref">11</a>,<a href="#ref-15Mgg4tfC" role="doc-biblioref">12</a>]</span>.
+HaplotypeCaller generated per-participant gVCFs for 419 T21 participants and 14 D21 controls, with ploidy set to three and two, respectively.
+The gVCFs were imported with GenomicsDBImport and jointly genotyped with GenotypeGVCFs; the resulting VCF was normalized and sorted with BCFtools v1.21 <span class="citation" data-cites="eyOvxHVn">[<a href="#ref-eyOvxHVn" role="doc-biblioref">13</a>]</span>.</p>
+<p>SNPs required QD ≥ 2, QUAL ≥ 30, FS ≤ 60, SOR ≤ 3, MQ ≥ 40, MQRankSum ≥ −12.5 and ReadPosRankSum ≥ −8; indels required QD ≥ 2, QUAL ≥ 30, FS ≤ 200 and ReadPosRankSum ≥ −20.
+Variants with missing required filtering annotations were excluded.
+Genotypes with GQ &lt; 20, DP &lt; 10 or missing GQ or DP were masked while retaining sample ploidy, and allele counts and frequencies were recalculated from called copies.</p>
+<h3 id="analysis-cohort-selection">Analysis cohort selection</h3>
 <p>To assess genetic effects, we required samples to have matched whole-blood bulk RNA sequencing counts, whole genome sequencing, cell-type composition, and all demographic and technical data (i.e., age, sex, BMI, and sample source) (Figure <a href="#fig:s1-covariates">S1</a>A).
 Additionally, while ~95% of individuals with DS have full T21, translocation accounts for ~5% and mosaicism for ~2% of cases <span class="citation" data-cites="lnuHgANf">[<a href="#ref-lnuHgANf" role="doc-biblioref">7</a>]</span>.
 Mosaicism affects expression levels (Figure <a href="#fig:s1-covariates">S1</a>B).
@@ -264,7 +254,7 @@ The T21/D21 ratio is then 1.5 × (1 + <em>r</em> × <em>p</em><sub>T21</sub>) / 
 If the allele has the same frequency in both populations, the ratio is 1.5.</p>
 <p>The cohort had 14 D21 participants with WGS, only 2 of which had matching transcriptomic data.
 Therefore, we estimated D21 allele frequencies from the GTEx whole-blood donors.
-The T21 participants contribute 822 alleles (3 each), and the 800 GTEx whole-blood donors contribute 1,600 (Supplementary Table S2 also gives the frequencies in gnomAD v4.1).
+The 274 T21 participants can contribute up to 822 alleles (three each), and the 800 GTEx whole-blood donors can contribute up to 1,600 (Supplementary Table S2 also gives the frequencies in gnomAD v4.1).
 Confidence intervals for the difference assume binomial sampling in both groups.
 Therefore, a T21 participant’s three copies are assumed independent, although two come from the same parent.
 We did not have parental WGS and therefore could not determine which parent experienced nondisjunction prior to mating.</p>
@@ -302,8 +292,8 @@ The interaction terms widened the standard error of the karyotype effect by a me
 <p>To determine whether HSA21 genes in whole blood from people with T21 are expressed in proportion to their extra copy, we compared transcript levels between T21 and D21 participants before and after ploidy correction (Figures <a href="#fig:overview">1</a>A and <a href="#fig:overview">1</a>B).</p>
 <div id="fig:overview" class="fignos">
 <figure>
-<img src="images/figures/fig_overview.png" style="width:100.0%" alt="Figure 1: Scheme of the methods used to test whether cis-eQTLs explain deviations from the expected dosage of HSA21 genes in T21. (A) Whole-blood RNA-seq, mass cytometry (19 cell-type fractions), covariates, and whole-genome sequencing from T21 and D21 Human Trisome Project participants, with GTEx v10 whole-blood eQTLs as the euploid reference. (B) Ploidy-aware differential expression, with an expected 1.5-fold change for HSA21 genes in T21, classifies HSA21 genes as expected or deviating (red, higher; blue, lower). (C) Ploidy-aware genotyping of HSA21 with Octopus (ploidy 3 in T21, 2 in D21) gives 0-3 alternate-allele copies per variant. (D) Within T21, the expression of each gene is tested against allele dosage at GTEx whole-blood variants within ±1 Mb, and detection is compared between deviating and expected-dosage genes. (E) Allele frequencies in T21 are compared with GTEx, and an additive model gives the shift in the T21/D21 ratio each variant could produce." />
-<figcaption aria-hidden="true"><span>Figure 1:</span> Scheme of the methods used to test whether <em>cis</em>-eQTLs explain deviations from the expected dosage of HSA21 genes in T21. (A) Whole-blood RNA-seq, mass cytometry (19 cell-type fractions), covariates, and whole-genome sequencing from T21 and D21 Human Trisome Project participants, with GTEx v10 whole-blood eQTLs as the euploid reference. (B) Ploidy-aware differential expression, with an expected 1.5-fold change for HSA21 genes in T21, classifies HSA21 genes as expected or deviating (red, higher; blue, lower). (C) Ploidy-aware genotyping of HSA21 with Octopus (ploidy 3 in T21, 2 in D21) gives 0-3 alternate-allele copies per variant. (D) Within T21, the expression of each gene is tested against allele dosage at GTEx whole-blood variants within ±1 Mb, and detection is compared between deviating and expected-dosage genes. (E) Allele frequencies in T21 are compared with GTEx, and an additive model gives the shift in the T21/D21 ratio each variant could produce.</figcaption>
+<img src="images/figures/fig_overview.png" style="width:100.0%" alt="Figure 1: Scheme of the methods used to test whether cis-eQTLs explain deviations from the expected dosage of HSA21 genes in T21. (A) Whole-blood RNA-seq, mass cytometry (19 cell-type fractions), covariates, and whole-genome sequencing from T21 and D21 Human Trisome Project participants, with GTEx v10 whole-blood eQTLs as the euploid reference. (B) Ploidy-aware differential expression, with an expected 1.5-fold change for HSA21 genes in T21, classifies HSA21 genes as expected or deviating (red, higher; blue, lower). (C) Ploidy-aware calling and joint genotyping of HSA21 with GATK (ploidy 3 in T21, 2 in D21) gives 0-3 alternate-allele copies per variant. (D) Within T21, the expression of each gene is tested against allele dosage at GTEx whole-blood variants within ±1 Mb, and detection is compared between deviating and expected-dosage genes. (E) Allele frequencies in T21 are compared with GTEx, and an additive model gives the shift in the T21/D21 ratio each variant could produce." />
+<figcaption aria-hidden="true"><span>Figure 1:</span> Scheme of the methods used to test whether <em>cis</em>-eQTLs explain deviations from the expected dosage of HSA21 genes in T21. (A) Whole-blood RNA-seq, mass cytometry (19 cell-type fractions), covariates, and whole-genome sequencing from T21 and D21 Human Trisome Project participants, with GTEx v10 whole-blood eQTLs as the euploid reference. (B) Ploidy-aware differential expression, with an expected 1.5-fold change for HSA21 genes in T21, classifies HSA21 genes as expected or deviating (red, higher; blue, lower). (C) Ploidy-aware calling and joint genotyping of HSA21 with GATK (ploidy 3 in T21, 2 in D21) gives 0-3 alternate-allele copies per variant. (D) Within T21, the expression of each gene is tested against allele dosage at GTEx whole-blood variants within ±1 Mb, and detection is compared between deviating and expected-dosage genes. (E) Allele frequencies in T21 are compared with GTEx, and an additive model gives the shift in the T21/D21 ratio each variant could produce.</figcaption>
 </figure>
 </div>
 <p>The HTP RNA-seq cohort consisted of 399 participants, 304 with T21 and 95 D21.
@@ -614,7 +604,7 @@ Whole-blood transcriptome data for research participants are available through S
 Mass cytometry data for 380+ research participants are available in Synapse (https://doi.org/10.7303/syn31488783).
 Whole genome sequencing data are available under controlled access in the NIH database of Genotypes and Phenotypes (dbGaP) under accession phs002981.v2.p1 and require a Data Access Request approved by the NHLBI Data Access Committee (https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002981.v2.p1).
 Whole-blood <em>cis</em>-eQTL data were obtained from the GTEx Portal (release v10; https://gtexportal.org/).</p>
-<p>All original code for ploidy-aware variant calling on HSA21 has been deposited at https://github.com/pivlab/dosage_comp and is publicly available as of the date of publication.
+<p>All original code for GATK-based, ploidy-aware variant calling, joint genotyping and quality control on HSA21 has been deposited at https://github.com/pivlab/dosage_comp and is publicly available as of the date of publication.
 Code for the ploidy-aware differential expression and common eQTL comparisons is available at https://github.com/greenelab/T21-eQTL.</p>
 <h2 id="acknowledgements">Acknowledgements</h2>
 <p>This work was funded by NIH grant R01 HD109765.</p>
@@ -662,14 +652,14 @@ The authors reviewed, tested, and validated all AI-generated content and take fu
 <div id="ref-11aafyDIp" class="csl-entry" role="doc-biblioentry">
 <div class="csl-left-margin">10. </div><div class="csl-right-inline"><strong>Genome‐Wide Association Studies of Down Syndrome Associated Congenital Heart Defects Suggests a Genetically Heterogeneous Risk for CHD in DS</strong> <div class="csl-block">Elizabeth R Feldman, Yunqi Li, David J Cutler, Tracie C Rosser, Stephanie B Wechsler, Lauren Sanclemente, Angela L Rachubinski, Natalina Elliott, Paresh Vyas, Irene Roberts, … Elizabeth J Leslie‐Clarkson</div> <em>Genetic Epidemiology</em> (2025-05-23) <a href="https://doi.org/hcjc5j">https://doi.org/hcjc5j</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1002/gepi.70010">10.1002/gepi.70010</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/40407036">40407036</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12278782">PMC12278782</a></div></div>
 </div>
-<div id="ref-14JixP88o" class="csl-entry" role="doc-biblioentry">
-<div class="csl-left-margin">11. </div><div class="csl-right-inline"><strong>A unified haplotype-based method for accurate and comprehensive variant calling</strong> <div class="csl-block">Daniel P Cooke, David C Wedge, Gerton Lunter</div> <em>Nature Biotechnology</em> (2021-03-29) <a href="https://doi.org/gjk4wp">https://doi.org/gjk4wp</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1038/s41587-021-00861-3">10.1038/s41587-021-00861-3</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/33782612">33782612</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7611855">PMC7611855</a></div></div>
+<div id="ref-14nSa8zB9" class="csl-entry" role="doc-biblioentry">
+<div class="csl-left-margin">11. </div><div class="csl-right-inline"><strong>The Genome Analysis Toolkit: A MapReduce framework for analyzing next-generation DNA sequencing data</strong> <div class="csl-block">Aaron McKenna, Matthew Hanna, Eric Banks, Andrey Sivachenko, Kristian Cibulskis, Andrew Kernytsky, Kiran Garimella, David Altshuler, Stacey Gabriel, Mark Daly, Mark A DePristo</div> <em>Genome Research</em> (2010-07-19) <a href="https://doi.org/bnzbn6">https://doi.org/bnzbn6</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1101/gr.107524.110">10.1101/gr.107524.110</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/20644199">20644199</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2928508">PMC2928508</a></div></div>
+</div>
+<div id="ref-15Mgg4tfC" class="csl-entry" role="doc-biblioentry">
+<div class="csl-left-margin">12. </div><div class="csl-right-inline"><strong>Scaling accurate genetic variant discovery to tens of thousands of samples</strong> <div class="csl-block">Ryan Poplin, Valentin Ruano-Rubio, Mark A DePristo, Tim J Fennell, Mauricio O Carneiro, Geraldine A Van der Auwera, David E Kling, Laura D Gauthier, Ami Levy-Moonshine, David Roazen, … Eric Banks</div> <em>openRxiv</em> (2017-11-14) <a href="https://doi.org/ggmrvr">https://doi.org/ggmrvr</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1101/201178">10.1101/201178</a></div></div>
 </div>
 <div id="ref-eyOvxHVn" class="csl-entry" role="doc-biblioentry">
-<div class="csl-left-margin">12. </div><div class="csl-right-inline"><strong>Twelve years of SAMtools and BCFtools</strong> <div class="csl-block">Petr Danecek, James K Bonfield, Jennifer Liddle, John Marshall, Valeriu Ohan, Martin O Pollard, Andrew Whitwham, Thomas Keane, Shane A McCarthy, Robert M Davies, Heng Li</div> <em>GigaScience</em> (2021-01-29) <a href="https://doi.org/gjxzc9">https://doi.org/gjxzc9</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1093/gigascience/giab008">10.1093/gigascience/giab008</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/33590861">33590861</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931819">PMC7931819</a></div></div>
-</div>
-<div id="ref-1Anhy7wy0" class="csl-entry" role="doc-biblioentry">
-<div class="csl-left-margin">13. </div><div class="csl-right-inline"><strong>Sustainable data analysis with Snakemake</strong> <div class="csl-block">Felix Mölder, Kim Philipp Jablonski, Brice Letcher, Michael B Hall, Christopher H Tomkins-Tinch, Vanessa Sochat, Jan Forster, Soohyun Lee, Sven O Twardziok, Alexander Kanitz, … Johannes Köster</div> <em>F1000Research</em> (2021-04-19) <a href="https://doi.org/gj76rq">https://doi.org/gj76rq</a> <div class="csl-block">DOI: <a href="https://doi.org/10.12688/f1000research.29032.2">10.12688/f1000research.29032.2</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/34035898">34035898</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114187">PMC8114187</a></div></div>
+<div class="csl-left-margin">13. </div><div class="csl-right-inline"><strong>Twelve years of SAMtools and BCFtools</strong> <div class="csl-block">Petr Danecek, James K Bonfield, Jennifer Liddle, John Marshall, Valeriu Ohan, Martin O Pollard, Andrew Whitwham, Thomas Keane, Shane A McCarthy, Robert M Davies, Heng Li</div> <em>GigaScience</em> (2021-01-29) <a href="https://doi.org/gjxzc9">https://doi.org/gjxzc9</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1093/gigascience/giab008">10.1093/gigascience/giab008</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/33590861">33590861</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931819">PMC7931819</a></div></div>
 </div>
 <div id="ref-w9AOzBMw" class="csl-entry" role="doc-biblioentry">
 <div class="csl-left-margin">14. </div><div class="csl-right-inline"><strong>Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2</strong> <div class="csl-block">Michael I Love, Wolfgang Huber, Simon Anders</div> <em>Genome Biology</em> (2014-12-05) <a href="https://doi.org/gd3zvn">https://doi.org/gd3zvn</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1186/s13059-014-0550-8">10.1186/s13059-014-0550-8</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/25516281">25516281</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4302049">PMC4302049</a></div></div>
@@ -702,7 +692,7 @@ The authors reviewed, tested, and validated all AI-generated content and take fu
 <div class="csl-left-margin">23. </div><div class="csl-right-inline"><strong>Deciphering Haplotype-level Chromosome Conformation Alteration in Down Syndrome by Haplotype-resolved Multi-omics Analysis</strong> <div class="csl-block">Chengchao Wu, Tianshu Zhou, Wenfu Ke, Wei Xiong, Zhihui Zhang, Siheng Zhang, Jinyue Wang, Lulu Deng, Keji Yan, Man Wang, … Zhijun Zhang</div> <em>Genomics, Proteomics &amp;amp; Bioinformatics</em> (2025-06-12) <a href="https://doi.org/hcmqb4">https://doi.org/hcmqb4</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1093/gpbjnl/qzaf054">10.1093/gpbjnl/qzaf054</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/40504033">40504033</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12571509">PMC12571509</a></div></div>
 </div>
 <div id="ref-zJ5PSzdc" class="csl-entry" role="doc-biblioentry">
-<div class="csl-left-margin">24. </div><div class="csl-right-inline"><strong>Cell-type-specific eQTLs underlie the genetic architecture of complex traits</strong> <div class="csl-block">Minhui Chen, Xinpei Wang, Lena Krockenberger, Rika Tyebally, Jeremy J Berg, Sebastian Pott, Jonathan Flint, Joseph E Powell, Brunilda Balliu, Xuanyao Liu, Andy Dahl</div> <em>Nature</em> (2026-08-26) <a href="https://doi.org/hcjc7w">https://doi.org/hcjc7w</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1038/s41586-026-10577-6">10.1038/s41586-026-10577-6</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/42649298">42649298</a></div></div>
+<div class="csl-left-margin">24. </div><div class="csl-right-inline"><strong>Cell-type-specific eQTLs underlie the genetic architecture of complex traits</strong> <div class="csl-block">Minhui Chen, Xinpei Wang, Lena Krockenberger, Rika Tyebally, Jeremy J Berg, Sebastian Pott, Jonathan Flint, Joseph E Powell, Brunilda Balliu, Xuanyao Liu, Andy Dahl</div> <em>Nature</em> (2026-08-26) <a href="https://doi.org/hcjc7w">https://doi.org/hcjc7w</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1038/s41586-026-10577-6">10.1038/s41586-026-10577-6</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/42649298">42649298</a> · PMCID: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13754615">PMC13754615</a></div></div>
 </div>
 <div id="ref-VKP3giTB" class="csl-entry" role="doc-biblioentry">
 <div class="csl-left-margin">25. </div><div class="csl-right-inline"><strong>Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease</strong> <div class="csl-block">Seyhan Yazar, Jose Alquicira-Hernandez, Kristof Wing, Anne Senabouth, MGrace Gordon, Stacey Andersen, Qinyi Lu, Antonia Rowson, Thomas RP Taylor, Linda Clarke, … Joseph E Powell</div> <em>Science</em> (2022-04-08) <a href="https://doi.org/gpvtmd">https://doi.org/gpvtmd</a> <div class="csl-block">DOI: <a href="https://doi.org/10.1126/science.abf3041">10.1126/science.abf3041</a> · PMID: <a href="https://www.ncbi.nlm.nih.gov/pubmed/35389779">35389779</a></div></div>
