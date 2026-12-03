@@ -1,7 +1,7 @@
 # Output directory containing the formatted manuscript
 
 The [`gh-pages`](https://github.com/greenelab/T21-cis-eqtl-Chr21-regulation-manuscript/tree/gh-pages) branch hosts the contents of this directory at <https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/>.
-The permalink for this webpage version is <https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/73f1c1cadc326449f65691d03ebae8e95fe60514/>.
+The permalink for this webpage version is <https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/15c88b00e5669586b7d7ae438ee3e000a10af5e1/>.
 To redirect to the permalink for the latest manuscript version at anytime, use the link <https://greenelab.github.io/T21-cis-eqtl-Chr21-regulation-manuscript/v/freeze/>.
 
 ## Files
@@ -35,4 +35,4 @@ Verifying timestamps with the `ots verify` command requires running a local bitc
 ## Source
 
 The manuscripts in this directory were built from
-[`73f1c1cadc326449f65691d03ebae8e95fe60514`](https://github.com/greenelab/T21-cis-eqtl-Chr21-regulation-manuscript/commit/73f1c1cadc326449f65691d03ebae8e95fe60514).
+[`15c88b00e5669586b7d7ae438ee3e000a10af5e1`](https://github.com/greenelab/T21-cis-eqtl-Chr21-regulation-manuscript/commit/15c88b00e5669586b7d7ae438ee3e000a10af5e1).
