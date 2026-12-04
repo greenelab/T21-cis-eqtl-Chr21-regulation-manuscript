@@ -22,6 +22,17 @@ Select the "Manubot" workflow, then the "Run workflow" button and check "generat
 
 Currently, equation numbers via `pandoc-eqnos` are not supported for DOCX output.
 
+## Submission PDFs
+
+Two scripts build the main text and the supplement as separate PDFs, each with its own reference list.
+Both split the content with [`split_content.py`](split_content.py), which turns cross-references between the two documents into literal labels (e.g. "Figure S1").
+
+- [`build_biorxiv.sh`](build_biorxiv.sh) writes `output/biorxiv/manuscript.pdf` and `output/biorxiv/supplement.pdf` with WeasyPrint and the Manubot citation style.
+- [`build_hgg.sh`](build_hgg.sh) writes `output/hgg/manuscript.pdf` and `output/hgg/supplement.pdf` for HGG Advances: AMA citations, 12 pt, double-spaced, with page numbers and continuous line numbers.
+  It compiles LaTeX with [tectonic](https://tectonic-typesetting.github.io), which must be on `PATH`; its options are in [`pandoc/defaults/pdf-hgg.yaml`](pandoc/defaults/pdf-hgg.yaml), [`assets/hgg-header.tex`](assets/hgg-header.tex) and [`pandoc/filters/hgg-latex.lua`](pandoc/filters/hgg-latex.lua).
+
+Run either from the repository root with the `manubot` environment active, e.g. `bash build/build_hgg.sh`.
+
 Format conversion is done using [Pandoc](https://pandoc.org/MANUAL.html).
 `build.sh` calls `pandoc` commands using the options specified in [`pandoc/defaults`](pandoc/defaults).
 Each file specifies a set of pandoc `--defaults` options for a given format.
