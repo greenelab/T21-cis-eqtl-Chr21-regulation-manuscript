@@ -6,6 +6,7 @@ filters:
 - pandoc-eqnos
 - pandoc-tablenos
 - pandoc-manubot-cite
+- journal-abbreviations.lua
 - citeproc
 wrap: preserve
 metadata:
