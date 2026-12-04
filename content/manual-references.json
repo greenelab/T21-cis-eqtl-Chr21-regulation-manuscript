@@ -59,5 +59,722 @@
   "publisher": "Cold Spring Harbor Laboratory",
   "PMID": "29021289",
   "PMCID": "PMC5668944"
+},
+{
+  "id": "doi:10.1126/science.aaz1776",
+  "type": "article-journal",
+  "title": "The GTEx Consortium atlas of genetic regulatory effects across human tissues",
+  "container-title": "Science",
+  "container-title-short": "Science",
+  "volume": "369",
+  "issue": "6509",
+  "page": "1318-1330",
+  "author": [
+    {
+      "literal": "GTEx Consortium"
+    },
+    {
+      "given": "François",
+      "family": "Aguet"
+    },
+    {
+      "given": "Shankara",
+      "family": "Anand"
+    },
+    {
+      "given": "Kristin G.",
+      "family": "Ardlie"
+    },
+    {
+      "given": "Stacey",
+      "family": "Gabriel"
+    },
+    {
+      "given": "Gad A.",
+      "family": "Getz"
+    },
+    {
+      "given": "Aaron",
+      "family": "Graubert"
+    },
+    {
+      "given": "Kane",
+      "family": "Hadley"
+    },
+    {
+      "given": "Robert E.",
+      "family": "Handsaker"
+    },
+    {
+      "given": "Katherine H.",
+      "family": "Huang"
+    },
+    {
+      "given": "Seva",
+      "family": "Kashin"
+    },
+    {
+      "given": "Xiao",
+      "family": "Li"
+    },
+    {
+      "given": "Daniel G.",
+      "family": "MacArthur"
+    },
+    {
+      "given": "Samuel R.",
+      "family": "Meier"
+    },
+    {
+      "given": "Jared L.",
+      "family": "Nedzel"
+    },
+    {
+      "given": "Duyen T.",
+      "family": "Nguyen"
+    },
+    {
+      "given": "Ayellet V.",
+      "family": "Segrè"
+    },
+    {
+      "given": "Ellen",
+      "family": "Todres"
+    },
+    {
+      "given": "Brunilda",
+      "family": "Balliu"
+    },
+    {
+      "given": "Alvaro N.",
+      "family": "Barbeira"
+    },
+    {
+      "given": "Alexis",
+      "family": "Battle"
+    },
+    {
+      "given": "Rodrigo",
+      "family": "Bonazzola"
+    },
+    {
+      "given": "Andrew",
+      "family": "Brown"
+    },
+    {
+      "given": "Christopher D.",
+      "family": "Brown"
+    },
+    {
+      "given": "Stephane E.",
+      "family": "Castel"
+    },
+    {
+      "given": "Donald F.",
+      "family": "Conrad"
+    },
+    {
+      "given": "Daniel J.",
+      "family": "Cotter"
+    },
+    {
+      "given": "Nancy",
+      "family": "Cox"
+    },
+    {
+      "given": "Sayantan",
+      "family": "Das"
+    },
+    {
+      "given": "Olivia M.",
+      "family": "de Goede"
+    },
+    {
+      "given": "Emmanouil T.",
+      "family": "Dermitzakis"
+    },
+    {
+      "given": "Jonah",
+      "family": "Einson"
+    },
+    {
+      "given": "Barbara E.",
+      "family": "Engelhardt"
+    },
+    {
+      "given": "Eleazar",
+      "family": "Eskin"
+    },
+    {
+      "given": "Tiffany Y.",
+      "family": "Eulalio"
+    },
+    {
+      "given": "Nicole M.",
+      "family": "Ferraro"
+    },
+    {
+      "given": "Elise D.",
+      "family": "Flynn"
+    },
+    {
+      "given": "Laure",
+      "family": "Fresard"
+    },
+    {
+      "given": "Eric R.",
+      "family": "Gamazon"
+    },
+    {
+      "given": "Diego",
+      "family": "Garrido-Martín"
+    },
+    {
+      "given": "Nicole R.",
+      "family": "Gay"
+    },
+    {
+      "given": "Michael J.",
+      "family": "Gloudemans"
+    },
+    {
+      "given": "Roderic",
+      "family": "Guigó"
+    },
+    {
+      "given": "Andrew R.",
+      "family": "Hame"
+    },
+    {
+      "given": "Yuan",
+      "family": "He"
+    },
+    {
+      "given": "Paul J.",
+      "family": "Hoffman"
+    },
+    {
+      "given": "Farhad",
+      "family": "Hormozdiari"
+    },
+    {
+      "given": "Lei",
+      "family": "Hou"
+    },
+    {
+      "given": "Hae Kyung",
+      "family": "Im"
+    },
+    {
+      "given": "Brian",
+      "family": "Jo"
+    },
+    {
+      "given": "Silva",
+      "family": "Kasela"
+    },
+    {
+      "given": "Manolis",
+      "family": "Kellis"
+    },
+    {
+      "given": "Sarah",
+      "family": "Kim-Hellmuth"
+    },
+    {
+      "given": "Alan",
+      "family": "Kwong"
+    },
+    {
+      "given": "Tuuli",
+      "family": "Lappalainen"
+    },
+    {
+      "given": "Xin",
+      "family": "Li"
+    },
+    {
+      "given": "Yanyu",
+      "family": "Liang"
+    },
+    {
+      "given": "Serghei",
+      "family": "Mangul"
+    },
+    {
+      "given": "Pejman",
+      "family": "Mohammadi"
+    },
+    {
+      "given": "Stephen B.",
+      "family": "Montgomery"
+    },
+    {
+      "given": "Manuel",
+      "family": "Muñoz-Aguirre"
+    },
+    {
+      "given": "Daniel C.",
+      "family": "Nachun"
+    },
+    {
+      "given": "Andrew B.",
+      "family": "Nobel"
+    },
+    {
+      "given": "Meritxell",
+      "family": "Oliva"
+    },
+    {
+      "given": "YoSon",
+      "family": "Park"
+    },
+    {
+      "given": "Yongjin",
+      "family": "Park"
+    },
+    {
+      "given": "Princy",
+      "family": "Parsana"
+    },
+    {
+      "given": "Abhiram S.",
+      "family": "Rao"
+    },
+    {
+      "given": "Ferran",
+      "family": "Reverter"
+    },
+    {
+      "given": "John M.",
+      "family": "Rouhana"
+    },
+    {
+      "given": "Chiara",
+      "family": "Sabatti"
+    },
+    {
+      "given": "Ashis",
+      "family": "Saha"
+    },
+    {
+      "given": "Matthew",
+      "family": "Stephens"
+    },
+    {
+      "given": "Barbara E.",
+      "family": "Stranger"
+    },
+    {
+      "given": "Benjamin J.",
+      "family": "Strober"
+    },
+    {
+      "given": "Nicole A.",
+      "family": "Teran"
+    },
+    {
+      "given": "Ana",
+      "family": "Viñuela"
+    },
+    {
+      "given": "Gao",
+      "family": "Wang"
+    },
+    {
+      "given": "Xiaoquan",
+      "family": "Wen"
+    },
+    {
+      "given": "Fred",
+      "family": "Wright"
+    },
+    {
+      "given": "Valentin",
+      "family": "Wucher"
+    },
+    {
+      "given": "Yuxin",
+      "family": "Zou"
+    },
+    {
+      "given": "Pedro G.",
+      "family": "Ferreira"
+    },
+    {
+      "given": "Gen",
+      "family": "Li"
+    },
+    {
+      "given": "Marta",
+      "family": "Melé"
+    },
+    {
+      "given": "Esti",
+      "family": "Yeger-Lotem"
+    },
+    {
+      "given": "Mary E.",
+      "family": "Barcus"
+    },
+    {
+      "given": "Debra",
+      "family": "Bradbury"
+    },
+    {
+      "given": "Tanya",
+      "family": "Krubit"
+    },
+    {
+      "given": "Jeffrey A.",
+      "family": "McLean"
+    },
+    {
+      "given": "Liqun",
+      "family": "Qi"
+    },
+    {
+      "given": "Karna",
+      "family": "Robinson"
+    },
+    {
+      "given": "Nancy V.",
+      "family": "Roche"
+    },
+    {
+      "given": "Anna M.",
+      "family": "Smith"
+    },
+    {
+      "given": "Leslie",
+      "family": "Sobin"
+    },
+    {
+      "given": "David E.",
+      "family": "Tabor"
+    },
+    {
+      "given": "Anita",
+      "family": "Undale"
+    },
+    {
+      "given": "Jason",
+      "family": "Bridge"
+    },
+    {
+      "given": "Lori E.",
+      "family": "Brigham"
+    },
+    {
+      "given": "Barbara A.",
+      "family": "Foster"
+    },
+    {
+      "given": "Bryan M.",
+      "family": "Gillard"
+    },
+    {
+      "given": "Richard",
+      "family": "Hasz"
+    },
+    {
+      "given": "Marcus",
+      "family": "Hunter"
+    },
+    {
+      "given": "Christopher",
+      "family": "Johns"
+    },
+    {
+      "given": "Mark",
+      "family": "Johnson"
+    },
+    {
+      "given": "Ellen",
+      "family": "Karasik"
+    },
+    {
+      "given": "Gene",
+      "family": "Kopen"
+    },
+    {
+      "given": "William F.",
+      "family": "Leinweber"
+    },
+    {
+      "given": "Alisa",
+      "family": "McDonald"
+    },
+    {
+      "given": "Michael T.",
+      "family": "Moser"
+    },
+    {
+      "given": "Kevin",
+      "family": "Myer"
+    },
+    {
+      "given": "Kimberley D.",
+      "family": "Ramsey"
+    },
+    {
+      "given": "Brian",
+      "family": "Roe"
+    },
+    {
+      "given": "Saboor",
+      "family": "Shad"
+    },
+    {
+      "given": "Jeffrey A.",
+      "family": "Thomas"
+    },
+    {
+      "given": "Gary",
+      "family": "Walters"
+    },
+    {
+      "given": "Michael",
+      "family": "Washington"
+    },
+    {
+      "given": "Joseph",
+      "family": "Wheeler"
+    },
+    {
+      "given": "Scott D.",
+      "family": "Jewell"
+    },
+    {
+      "given": "Daniel C.",
+      "family": "Rohrer"
+    },
+    {
+      "given": "Dana R.",
+      "family": "Valley"
+    },
+    {
+      "given": "David A.",
+      "family": "Davis"
+    },
+    {
+      "given": "Deborah C.",
+      "family": "Mash"
+    },
+    {
+      "given": "Philip A.",
+      "family": "Branton"
+    },
+    {
+      "given": "Laura K.",
+      "family": "Barker"
+    },
+    {
+      "given": "Heather M.",
+      "family": "Gardiner"
+    },
+    {
+      "given": "Maghboeba",
+      "family": "Mosavel"
+    },
+    {
+      "given": "Laura A.",
+      "family": "Siminoff"
+    },
+    {
+      "given": "Paul",
+      "family": "Flicek"
+    },
+    {
+      "given": "Maximilian",
+      "family": "Haeussler"
+    },
+    {
+      "given": "Thomas",
+      "family": "Juettemann"
+    },
+    {
+      "given": "W. James",
+      "family": "Kent"
+    },
+    {
+      "given": "Christopher M.",
+      "family": "Lee"
+    },
+    {
+      "given": "Conner C.",
+      "family": "Powell"
+    },
+    {
+      "given": "Kate R.",
+      "family": "Rosenbloom"
+    },
+    {
+      "given": "Magali",
+      "family": "Ruffier"
+    },
+    {
+      "given": "Dan",
+      "family": "Sheppard"
+    },
+    {
+      "given": "Kieron",
+      "family": "Taylor"
+    },
+    {
+      "given": "Stephen J.",
+      "family": "Trevanion"
+    },
+    {
+      "given": "Daniel R.",
+      "family": "Zerbino"
+    },
+    {
+      "given": "Nathan S.",
+      "family": "Abell"
+    },
+    {
+      "given": "Joshua",
+      "family": "Akey"
+    },
+    {
+      "given": "Lin",
+      "family": "Chen"
+    },
+    {
+      "given": "Kathryn",
+      "family": "Demanelis"
+    },
+    {
+      "given": "Jennifer A.",
+      "family": "Doherty"
+    },
+    {
+      "given": "Andrew P.",
+      "family": "Feinberg"
+    },
+    {
+      "given": "Kasper D.",
+      "family": "Hansen"
+    },
+    {
+      "given": "Peter F.",
+      "family": "Hickey"
+    },
+    {
+      "given": "Farzana",
+      "family": "Jasmine"
+    },
+    {
+      "given": "Lihua",
+      "family": "Jiang"
+    },
+    {
+      "given": "Rajinder",
+      "family": "Kaul"
+    },
+    {
+      "given": "Muhammad G.",
+      "family": "Kibriya"
+    },
+    {
+      "given": "Jin Billy",
+      "family": "Li"
+    },
+    {
+      "given": "Qin",
+      "family": "Li"
+    },
+    {
+      "given": "Shin",
+      "family": "Lin"
+    },
+    {
+      "given": "Sandra E.",
+      "family": "Linder"
+    },
+    {
+      "given": "Brandon L.",
+      "family": "Pierce"
+    },
+    {
+      "given": "Lindsay F.",
+      "family": "Rizzardi"
+    },
+    {
+      "given": "Andrew D.",
+      "family": "Skol"
+    },
+    {
+      "given": "Kevin S.",
+      "family": "Smith"
+    },
+    {
+      "given": "Michael",
+      "family": "Snyder"
+    },
+    {
+      "given": "John",
+      "family": "Stamatoyannopoulos"
+    },
+    {
+      "given": "Hua",
+      "family": "Tang"
+    },
+    {
+      "given": "Meng",
+      "family": "Wang"
+    },
+    {
+      "given": "Latarsha J.",
+      "family": "Carithers"
+    },
+    {
+      "given": "Ping",
+      "family": "Guan"
+    },
+    {
+      "given": "Susan E.",
+      "family": "Koester"
+    },
+    {
+      "given": "A. Roger",
+      "family": "Little"
+    },
+    {
+      "given": "Helen M.",
+      "family": "Moore"
+    },
+    {
+      "given": "Concepcion R.",
+      "family": "Nierras"
+    },
+    {
+      "given": "Abhi K.",
+      "family": "Rao"
+    },
+    {
+      "given": "Jimmie B.",
+      "family": "Vaught"
+    },
+    {
+      "given": "Simona",
+      "family": "Volpi"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        9,
+        11
+      ]
+    ]
+  },
+  "DOI": "10.1126/science.aaz1776",
+  "URL": "https://doi.org/ghbnhr",
+  "publisher": "American Association for the Advancement of Science (AAAS)",
+  "PMID": "32913098",
+  "PMCID": "PMC7737656"
 }
 ]
