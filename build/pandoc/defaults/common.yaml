@@ -9,5 +9,6 @@ filters:
 - citeproc
 wrap: preserve
 metadata:
-  csl: build/assets/style.csl
+  # AMA (HGG Advances); build_biorxiv.sh swaps back to style.csl
+  csl: build/assets/american-medical-association.csl
   link-citations: true
