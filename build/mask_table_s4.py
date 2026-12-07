@@ -1,4 +1,4 @@
-"""Mask low-count cohort allele frequencies in Supplementary Table S2.
+"""Mask low-count cohort allele frequencies in Supplementary Table S4 (Table S2 until 2026-12-07).
 
 A variant whose minor allele is observed on 5 or fewer of the 822 T21
 chromosome copies (274 participants x 3 copies) could help identify the
@@ -7,7 +7,7 @@ are replaced with the label "5 or lower". The GTEx and gnomAD columns are
 public and are left as they are. Running the script on an already masked
 table leaves it unchanged.
 
-Usage: python build/mask_table_s2.py IN.csv OUT.csv
+Usage: python build/mask_table_s4.py IN.csv OUT.csv
 """
 
 import csv
