@@ -9,6 +9,7 @@
 -- before citeproc formats them.
 
 local NLM = {
+  ["Biochemical and Biophysical Research Communications"] = "Biochem Biophys Res Commun",
   ["Cell Reports"] = "Cell Rep",
   ["European Journal of Neuroscience"] = "Eur J Neurosci",
   ["Genetic Epidemiology"] = "Genet Epidemiol",
