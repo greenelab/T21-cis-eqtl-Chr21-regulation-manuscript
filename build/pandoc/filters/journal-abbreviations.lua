@@ -17,6 +17,7 @@ local NLM = {
   ["Genomics, Proteomics & Bioinformatics"] = "Genomics Proteomics Bioinformatics",
   ["GigaScience"] = "Gigascience",
   ["Human Molecular Genetics"] = "Hum Mol Genet",
+  ["International Journal of Molecular Sciences"] = "Int J Mol Sci",
   ["Journal of the Royal Statistical Society Series B: Statistical Methodology"] = "J R Stat Soc Series B Stat Methodol",
   ["Nucleic Acids Research"] = "Nucleic Acids Res",
   ["Nutrition, Metabolism and Cardiovascular Diseases"] = "Nutr Metab Cardiovasc Dis",
