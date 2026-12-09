@@ -1,13 +1,14 @@
 ---
-title: "Common *cis*-eQTLs do not explain chromosome 21 gene expression deviations from the ploidy expectation in Trisomy 21"
+title: "Common *cis*-acting expression quantitative trait loci do not explain chromosome 21 gene expression deviations from the ploidy expectation in trisomy 21"
 date: null  # Defaults to date generated, but can specify like '2022-10-31'.
 keywords:
   - Down syndrome
-  - trisomy 21
-  - chromosome 21
-  - eQTL
-  - gene expression
+  - aneuploidy
+  - copy number
+  - allele frequency
+  - regulatory variation
   - whole blood
+  - Human Trisome Project
 lang: en-US
 authors:
   - name: Lucas A. Gillenwater

@@ -42,7 +42,9 @@ for part in main supplement; do
   if [ "$part" = "main" ]; then name="manuscript"; fi
   # pandoc adds up input files across defaults files, so each part gets its
   # own copy of common.yaml with the input path replaced.
-  sed "s#^input-file: .*#input-file: $OUT/$part/manuscript.md#" \
+  # The bioRxiv PDFs keep the original Manubot citation style.
+  sed -e "s#^input-file: .*#input-file: $OUT/$part/manuscript.md#" \
+      -e "s#^  csl: .*#  csl: build/assets/style.csl#" \
     "$PANDOC_DATA_DIR/defaults/common.yaml" > "$OUT/$part/common.yaml"
   echo "output-file: $OUT/$name.pdf" > "$OUT/$part/output.yaml"
 

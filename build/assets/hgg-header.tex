@@ -1,0 +1,42 @@
+% Preamble additions for the HGG Advances submission PDFs (build/build_hgg.sh).
+% Continuous line numbers in the left margin.
+\usepackage{lineno}
+\linenumbers
+% Figures and tables stay where they are defined, so each "Alt text:" line
+% sits directly under its figure and caption.
+\usepackage{float}
+\floatplacement{figure}{H}
+\floatplacement{table}{H}
+% Figure and table captions small and single-spaced, so that a figure and its
+% caption fit on one page (hgg-latex.lua limits figures to half the page).
+\usepackage{caption}
+\captionsetup{font={small,stretch=1}}
+% Environments for tagged figures and tables (Figure S1, Table S3, ...).
+% pandoc-fignos and pandoc-tablenos write these to header-includes, which
+% --include-in-header replaces, so they are copied here as the filters ask.
+\newenvironment{fignos:tagged-figure}[1][]{
+  \let\oldthefigure\thefigure
+  \let\oldtheHfigure\theHfigure
+  \renewcommand{\thefigure}{#1}
+  \renewcommand{\theHfigure}{#1}
+}{
+  \let\thefigure\oldthefigure
+  \let\theHfigure\oldtheHfigure
+  \addtocounter{figure}{-1}
+}
+\newenvironment{tablenos:tagged-table}[1][]{
+  \let\oldthetable\thetable
+  \let\oldtheHtable\theHtable
+  \renewcommand{\thetable}{#1}
+  \renewcommand{\theHtable}{#1}
+}{
+  \let\thetable\oldthetable
+  \let\theHtable\oldtheHtable
+  \addtocounter{table}{-1}
+}
+% Tables small and single-spaced, so that the wide supplementary tables fit
+% the text width.
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small\singlespacing}
+% Landscape pages for the widest tables (hgg-latex.lua).
+\usepackage{pdflscape}

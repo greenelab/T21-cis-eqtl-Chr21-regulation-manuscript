@@ -6,8 +6,10 @@ filters:
 - pandoc-eqnos
 - pandoc-tablenos
 - pandoc-manubot-cite
+- journal-abbreviations.lua
 - citeproc
 wrap: preserve
 metadata:
-  csl: build/assets/style.csl
+  # AMA (HGG Advances); build_biorxiv.sh swaps back to style.csl
+  csl: build/assets/american-medical-association.csl
   link-citations: true

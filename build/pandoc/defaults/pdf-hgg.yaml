@@ -1,0 +1,26 @@
+# Pandoc --defaults for the HGG Advances submission PDFs (build/build_hgg.sh).
+# Load on top of common defaults. LaTeX via tectonic, because WeasyPrint
+# cannot number lines: 12 pt, double-spaced, page numbers in the footer and
+# continuous line numbers (lineno).
+to: latex
+pdf-engine: tectonic
+filters:
+- hgg-latex.lua
+include-in-header:
+- build/assets/hgg-header.tex
+variables:
+  documentclass: article
+  fontsize: 12pt
+  linestretch: 2
+  geometry: margin=1in
+  # TeX Gyre Termes (a Times clone) ships with tectonic's bundle, so the
+  # build does not depend on fonts installed on the machine.
+  mainfont: texgyretermes-regular.otf
+  mainfontoptions:
+  - BoldFont=texgyretermes-bold.otf
+  - ItalicFont=texgyretermes-italic.otf
+  - BoldItalicFont=texgyretermes-bolditalic.otf
+  colorlinks: true
+  linkcolor: black
+  urlcolor: black
+  citecolor: black
