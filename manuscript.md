@@ -12,6 +12,7 @@ date-meta: '2026-12-03'
 author-meta:
 - Lucas A. Gillenwater
 - Mary A. Allen
+- Rawan Elshobaky
 - Milton Pividori
 - Casey S. Greene
 - Marc Subirana-Granés
@@ -43,6 +44,10 @@ header-includes: |
   <meta name="citation_author" content="Mary A. Allen" />
   <meta name="citation_author_institution" content="BioFrontiers Institute, University of Colorado Boulder, Boulder, CO" />
   <meta name="citation_author_orcid" content="0000-0001-7490-0165" />
+  <meta name="citation_author" content="Rawan Elshobaky" />
+  <meta name="citation_author_institution" content="Department of Biomedical Informatics, University of Colorado Anschutz, Aurora, CO" />
+  <meta name="citation_author_institution" content="Department of Biostatistics and Informatics, University of Colorado Anschutz, Aurora, CO" />
+  <meta name="citation_author_orcid" content="0000-0001-6603-2601" />
   <meta name="citation_author" content="Milton Pividori" />
   <meta name="citation_author_institution" content="Department of Biomedical Informatics, University of Colorado Anschutz, Aurora, CO" />
   <meta name="citation_author_orcid" content="0000-0002-3035-4403" />
@@ -101,6 +106,16 @@ manubot-clear-requests-cache: false
     <br>
   <small>
      BioFrontiers Institute, University of Colorado Boulder, Boulder, CO
+  </small>
+
++ **Rawan Elshobaky**
+  <br>
+    ![ORCID icon](images/orcid.svg){.inline_icon width=16 height=16}
+    [0000-0001-6603-2601](https://orcid.org/0000-0001-6603-2601)
+    <br>
+  <small>
+     Department of Biomedical Informatics, University of Colorado Anschutz, Aurora, CO
+     Department of Biostatistics and Informatics, University of Colorado Anschutz, Aurora, CO
   </small>
 
 + **Milton Pividori**
