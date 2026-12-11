@@ -199,14 +199,14 @@ Here we extend the methodology of Hunter et al. to the population level.
 We assess how *cis*-eQTLs on HSA21 affect whole-blood gene expression in a large cohort of individuals with and without DS. <!-- You briefly define cis in the abstract. I think if space allows, it's worth briefly orienting the reader with what you mean by cis-eQTL. That'd make mentioning trans-eQTLs later make more sense. -->
 We account for triploidy and cell-type composition in the differential expression analysis.
 We perform ploidy-aware genotyping of HSA21 in people with T21 to accurately represent allele counts.
-We compare the sample genotypes against common eQTLs found in whole blood of disomic individuals in the GTEx cohort. <!-- You've been using euploid so far, so I -->
+We compare the sample genotypes against common eQTLs found in whole blood of disomic individuals in the GTEx cohort. <!-- You've been using euploid so far, so I'd keep it consistent. -->
 Overall, common *cis*-eQTLs affect HSA21 gene expression in people with T21 as they do in D21 individuals, but they do not explain which genes deviate from the expected 1.5-fold change.
 The genotype of one person can account for that person's deviations, as in Hunter et al., but common *cis*-regulatory variation does not explain the deviation at the population level.
 
 ## Methods
 
 ### Study participants and ethics
-As part of the INCLUDE project, the Linda Crnic Institute for Down Syndrome at the University of Colorado Anschutz Medical Campus enrolled participants under a study protocol approved by the Colorado Multiple Institutional Review Board (COMIRB #15-2170).
+As part of the INCLUDE (INvestigation of Co-occurring conditions across the Lifespan to Understand Down syndromE) project, the Linda Crnic Institute for Down Syndrome at the University of Colorado Anschutz Medical Campus enrolled participants under a study protocol approved by the Colorado Multiple Institutional Review Board (COMIRB #15-2170).
 Human Trisome Project (HTP) researchers at the Linda Crnic Institute for Down Syndrome obtained written informed consent from all participants over 7 years old, as allowed by their cognitive ability, or from their legally authorized representative.
 Regardless of study participant age or cognitive ability, researchers explained study procedures to the participant.
 HTP researchers recorded age, sex, and body mass index (BMI) during the visit.
@@ -224,7 +224,7 @@ Cells were then labeled with Cell-ID Intercalator-Ir and quantified on a Helios 
 Batched FCS files were demultiplexed and individual samples were normalized across batches.
 
 ### Whole-genome sequencing and alignment
-Whole genome sequencing of Human Trisome Project participants was performed at the Broad Institute as part of the NIH INCLUDE and Gabriella Miller Kids First projects, and the cohort is described by Feldman et al. [@doi:10.1002/gepi.70010].
+Whole genome sequencing of HTP participants was performed at the Broad Institute as part of the NIH INCLUDE and Gabriella Miller Kids First projects, and the cohort is described by Feldman et al. [@doi:10.1002/gepi.70010].
 PCR-free libraries were prepared from genomic DNA sheared to approximately 385 bp using the KAPA Hyper Prep kit without amplification, and sequenced on an Illumina NovaSeq 6000 (S4 flow cells) to a target read depth of ~30x coverage to produce 151 bp paired-end reads.
 
 Reads were aligned to the GRCh38 reference genome (Homo_sapiens_assembly38) with BWA-MEM v0.7.15, duplicate-marked with Picard v2.20.4, and base quality score recalibrated with GATK v4.0.10.1 using the Broad WholeGenomeGermlineSingleSample workflow.
@@ -241,7 +241,7 @@ Genotypes with GQ < 20, DP < 10 or missing GQ or DP were masked while retaining 
 
 
 ### Analysis cohort selection
-To assess genetic effects, we required samples to have matched whole-blood bulk RNA sequencing counts, whole genome sequencing, cell-type composition, and all demographic and technical data (i.e., age, sex, BMI, and sample source) (Figure {@fig:s1-covariates}A).
+To assess genetic effects, we required samples to have matched whole-blood bulk RNA sequencing counts, whole genome sequencing, cell-type composition, and all demographic and technical data (i.e., age, sex, BMI, and sample source) (Figure {@fig:s1-covariates}A). <!-- In Fig. S1A, visit was even more significant than BMI, yet it wasn't included in the model. Explaining why would be useful. -->
 Additionally, while ~95% of individuals with DS have full T21, translocation accounts for ~5% and mosaicism for ~2% of cases [@doi:10.1038/s41572-019-0143-7].
 Mosaicism affects expression levels (Figure {@fig:s1-covariates}B).
 Therefore, we removed samples with mosaic T21 (9 samples).
@@ -542,7 +542,7 @@ The authors reviewed, tested, and validated all AI-generated content and take fu
 Before attributing a gene's deviation from the 1.5-fold expectation to HSA21 dosage rather than age, BMI, or blood-cell composition, we confirmed, in the full cohort, that: (1) several clinical and demographic factors differ significantly by karyotype (age p = 0.033, BMI p < 0.0001; sex did not differ as strongly (p=0.0982) though still differed); (2) directly measured blood-cell-type composition is associated with expression of thousands of genes genome-wide; and (3) the 9 mosaic-DS participants, whose cells do not all carry the extra chromosome, show a smaller chromosome-21 dosage effect (mean composite HSA21 index ≈ 1.07x) than participants with full trisomy (≈1.35--1.45x), a sanity check that the dosage measurement itself behaves as expected.
 These findings motivate adjusting for age, sex, BMI, sample source, and cell-type composition in the primary analysis (Figure {@fig:s1-covariates}).
 
-![Covariate evidence for the adjusted analysis. (A) Association of each candidate covariate with karyotype (−log~10~ p), colored by whether it entered the adjusted model; the dotted line marks p = 0.05. (B) HSA21 expression index (median ratio of HSA21 gene expression to D21) by karyotype subtype as recorded in the INCLUDE Data Hub (DS T21, Down syndrome with the subtype unspecified), with reference lines at 1 and 1.5; mosaic participants sit near 1. (C) Number of genes associated with each CyTOF cell fraction within T21 at 5% FDR. (D) For each gene that deviates in either analysis, the contribution of each covariate to the shift in log~2~ fold change between the unadjusted and adjusted analyses, colored by covariate.](images/figures/fig_S1_covariate_evidence.png){#fig:s1-covariates tag="S1" width="100%"}
+![Covariate evidence for the adjusted analysis. (A) Association of each candidate covariate with karyotype (−log~10~ p), colored by whether it entered the adjusted model; the dotted line marks p = 0.05. (B) HSA21 expression index (median ratio of HSA21 gene expression to D21) by karyotype subtype as recorded in the INCLUDE Data Hub (DS T21, Down syndrome with the subtype unspecified), with reference lines at 1 and 1.5; mosaic participants sit near 1. <!-- What's the difference between T21 and DS T21? How can sb have T21 but not DS? --> (C) Number of genes associated with each CyTOF cell fraction within T21 at 5% FDR. (D) For each gene that deviates in either analysis, the contribution of each covariate to the shift in log~2~ fold change between the unadjusted and adjusted analyses, colored by covariate.](images/figures/fig_S1_covariate_evidence.png){#fig:s1-covariates tag="S1" width="100%"}
 
 ### Supplement B: Genotype structure in the within-T21 eQTL tests
 ![Genotype structure in the within-T21 tests. (A) Quantile–quantile plots of T21 expression regressed on common HSA21 long-arm variants at least 5 Mb from each gene, for the assessable HSA21 genes (left) and for HSA22 reference genes (right), without covariate adjustment (unadjusted) and with the covariates regressed out of expression and genotype (adjusted); shaded, 95% range over 200 participant permutations. Each plot shows expected −log~10~ p up to 4, where most tests lie; the inset shows the full range with that window outlined. (B) Genomic inflation factor λ per gene set with its permutation 95% range. (C) Per-gene λ in the adjusted analysis, HSA21 assessable and HSA22 reference genes, with deviating genes colored by direction (red, higher than expected; blue, lower than expected); filled points lie outside the gene's own permutation 95% range. The five genes with the highest λ and the deviating genes outside their own range are labeled. (D) Each covariate of the adjusted analysis regressed on every common HSA21 long-arm variant; filled points lie outside their own permutation 95% range.](images/figures/fig_distal_inflation.png){#fig:s2-distal-inflation tag="S2" width="90%"}
@@ -559,6 +559,7 @@ Without covariate adjustment (302 T21 participants), λ was 1.074 for HSA21 gene
 In the primary analysis (274 T21 participants), with age, sex, BMI, sample source, and cell-type composition regressed out of both expression and genotype dosage as in the *cis*-eQTL test, λ was 1.020 for HSA21 genes (permutation range 0.966–1.031), 1.016 for the 13 deviating genes, and 1.017 for HSA22 genes, all within their permutation ranges.
 Three of the 24 adjustment covariates were themselves associated with HSA21 genotype across the chromosome, against a permutation median of 0 (Figure {@fig:s2-distal-inflation}D): recruitment at NDSC2019 and the CD27+ B-cell and CD4+ central memory T-cell fractions.
 The adjusted tests are therefore not inflated beyond their permutation range at the level of the gene set, but the adjustment reaches that through covariates that track genotype structure rather than through a direct measure of ancestry, and some gene-level structure may remain: 11 HSA21 genes lay outside their own permutation range against a permutation median of 3 (p = 0.04), among them two deviating genes, *COL6A2* and *ABCC13* (permutation p = 0.020 and 0.025; Figure {@fig:s2-distal-inflation}C).
+<!-- Was this section written before finding the PCs and ancestry? In the beginning, you mentioned not having PCs, and I assumed the genetic PCs are different from the cis-eqtl PCs, but now you mention not having a direct measure of ancestry, but wouldn't that be the peddy PCs? -->
 
 ### Supplement C: Comparison across covariate models
 Running the identical pipeline without covariate adjustment and without excluding mosaic participants (397 participants: 302 T21, 95 D21) identified 23 deviating genes (10 higher, 13 lower) rather than 13, and detected a *cis*-eQTL for 14 of 20 testable genes rather than 8 of 10.
@@ -594,7 +595,7 @@ None of the six genes higher than expected deviated under the interaction model,
 | *CBR3* | Higher | 0.10 (−0.05, 0.25) | **0.53 (0.27, 0.78)** | 0.00 (−0.43, 0.44) |
 | *ATP5PF* | Higher | 0.27 (0.13, 0.41) | **0.48 (0.22, 0.74)** | 0.19 (−0.24, 0.62) |
 
-Table: Ploidy-corrected log~2~ fold change (95% CI) of the 13 deviating genes under the unadjusted, adjusted (primary), and karyotype × cell-fraction interaction models. Bold estimates deviate in that model (adjusted p < 0.01 and a fold change of at least 1.33 in either direction). Genes are ordered from the most to the least robust. {#tbl:s3-model-comparison tag="S3"}
+Table: Ploidy-corrected log~2~ fold change (95% CI) of the 13 deviating genes under the unadjusted, adjusted (primary), and karyotype × cell-fraction interaction models. Bold estimates deviate in that model (adjusted p < 0.01 and a fold change of at least 1.33 in either direction). Genes are ordered from the most to the least robust. {#tbl:s3-model-comparison tag="S3"} <!-- Explain what the bolded values signify (e.g., crossing a specific threshold?) -->
 :::
 
 ::: {style="font-size: 0.9em; break-inside: avoid; page-break-inside: avoid"}
